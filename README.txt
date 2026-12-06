@@ -30,7 +30,7 @@ Il sera possible de consulter l'historique des dates de modification d'un projet
 
 2. Corbeille
 
-Une corbeille sera présente et permettra de conserver et consulter les tentatives supprimées.
+Une corbeille sera présente et permettra de conserver et consulter les projets supprimées.
 Il sera possible de restaurer un projet présent dans la corbeille.
 Il sera également possible de supprimer définitivement un projet depuis celle-ci.
 Un projet présent dans la corbeille sera supprimé 30 jours après y avoir été placé.
